@@ -1,0 +1,539 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/*CINEMATIC BACKGROUND*/
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(255, 0, 150, 0.25), transparent 40%),
+    radial-gradient(circle at 80% 20%, rgba(0, 200, 255, 0.25), transparent 40%),
+    radial-gradient(circle at 60% 80%, rgba(140, 0, 255, 0.25), transparent 45%),
+    linear-gradient(120deg, #02010a, #060014, #02010a);
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+}
+
+
+#para .sentence {
+  position: absolute;
+  text-align: center;
+  right: 310px;
+
+}
+
+/* for the circles in the backgraound */
+.circle1 {
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  position: absolute;
+  top: -100px;
+  right: 300px;
+  background-color: rgb(204, 21, 221);
+}
+
+.circle2 {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  border-radius: 50%;
+  left: 50px;
+  top: 600px;
+  background-color: red;
+}
+
+.circle3 {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  border-radius: 50%;
+  background-color: rgb(148, 2, 2);
+  top: 520px;
+  right: 900px;
+}
+
+.circle4 {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  border-radius: 50%;
+  background-color: black;
+  top: 250px;
+}
+
+.circle5 {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  border-radius: 50%;
+  background-color: rgb(157, 194, 9);
+  top: 500px;
+  right: 850px;
+}
+
+.circle6 {
+  width: 300px;
+  height: 300px;
+  position: absolute;
+  border-radius: 50%;
+  background-color: #b9c1cc;
+  top: 500px;
+  left: 1000px;
+}
+
+.circle7 {
+  width: 400px;
+  height: 400px;
+  position: absolute;
+  border-radius: 50%;
+  background-color: #d8b4fe;
+  left: -190px;
+  top: 150px;
+}
+
+/* for the green square at the top right  */
+.square1 {
+  height: 100px;
+  width: 100px;
+  position: absolute;
+  right: 100px;
+  background-color: aquamarine;
+  border: 20%;
+}
+
+/* for the black square at the top right  */
+.square2 {
+  height: 100px;
+  width: 100px;
+  position: absolute;
+  right: 160px;
+  top: 35px;
+  background-color: rgb(0, 0, 0);
+  border: 20%;
+}
+
+/* for the paragraph section  */
+#zero {
+  background-color: #d8b4fe;
+  width: 210px;
+  text-align: center;
+  height: 80px;
+  right: 800px;
+  top: 300px;
+  border-radius: 20%;
+  position: absolute;
+}
+
+#main h1 {
+  position: absolute;
+  text-align: center;
+  top: -300px;
+  text-decoration: underline;
+
+}
+
+/* for the calculator  */
+#para .sentence {
+  color: rgb(0, 0, 0);
+  background-color: rgb(0, 0, 0);
+  border-radius: 10%;
+  right: 350px;
+  top: 100px;
+  /* for positioning the calculator */
+  height: 720px;
+  width: 390px;
+}
+
+/* for the buttons in the calculator  */
+
+/*CENTERING  */
+#para {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CALCULATOR BODY (METAL FRAME)*/
+.sentence {
+  width: 330px;
+  border-radius: 26px;
+  background:
+    linear-gradient(145deg,
+      #2e3342,
+      #12141c);
+
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.15),
+    inset 0 -6px 12px rgba(0, 0, 0, 0.9),
+    0 40px 80px rgba(0, 0, 0, 0.75);
+
+  position: relative;
+}
+
+/*METALLIC SHINE OVERLAY*/
+.sentence::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 26px;
+  background: linear-gradient(120deg,
+      rgba(255, 255, 255, 0.08),
+      transparent 40%);
+  pointer-events: none;
+}
+
+/*DISPLAY*/
+#enter {
+  width: 100%;
+  height: 68px;
+  border-radius: 16px;
+  border: none;
+  outline: none;
+
+  background:
+    linear-gradient(180deg, #72a4e1, #b9c1cc);
+
+  box-shadow:
+    inset 0 4px 8px rgba(0, 0, 0, 0.35),
+    inset 0 -2px 4px rgba(255, 255, 255, 0.6);
+
+  font-size: 26px;
+  font-weight: 600;
+  text-align: right;
+  padding: 0 16px;
+  color: #111;
+}
+
+/*BUTTON ROWS*/
+#button1,
+#button2,
+#button3,
+#button4,
+#button5,
+#button6,
+#button7 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+#button5 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* METALLIC BUTTON */
+.btn {
+  height: 56px;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+
+  background:
+    linear-gradient(145deg,
+      #d7dbe2,
+      #8f97a5);
+
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.9),
+    inset 0 -4px 6px rgba(0, 0, 0, 0.45),
+    0 10px 22px rgba(0, 0, 0, 0.65);
+
+  font-size: 20px;
+  font-weight: 600;
+  color: #111;
+  transition: all 0.15s ease;
+}
+
+/* OPERATOR BUTTON */
+.btnl {
+  height: 56px;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+
+  background:
+    linear-gradient(145deg,
+      #ffcc70,
+      #c98b22);
+
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.8),
+    inset 0 -4px 6px rgba(0, 0, 0, 0.5),
+    0 12px 26px rgba(255, 170, 40, 0.55);
+
+  font-size: 22px;
+  font-weight: 700;
+  color: #2a1700;
+  transition: all 0.15s ease;
+}
+
+/* FOR THE SCIENTIFIC BUTTONS  */
+#button-sci {}
+
+/*HOVER (PREMIUM FEEL)*/
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btnl:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px rgba(255, 170, 40, 0.8);
+}
+
+/* FOR THE PRESS EFFECT */
+.btn:active,
+.btnl:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 6px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* for the bitmoji position  */
+.home-img .img-box .img-item {
+  left: -10px;
+  top: 100px;
+  position: absolute;
+}
+
+/* for the preview screen padding  */
+#enter {
+  padding-right: 55px !important;
+  /* Space for preview screen  */
+}
+
+/* for making the shadow on the bitmoji  */
+.img-item {
+  filter: drop-shadow(20px 10px 20px black);
+}
+
+/* for the cal BUTTON  */
+#hexacal {
+  all: unset;
+  /* Clean slate */
+  position: relative;
+  width: 160px;
+  height: 90px;
+  background: #1a1a1a;
+  color: #fff;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 1.3rem;
+  letter-spacing: 8px;
+  cursor: pointer;
+  clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+  /* Tactical slanted shape */
+  border-right: 4px solid #ff003c;
+  /* Red alert accent */
+  transition: 0.2s;
+  /* for the positioning  */
+  top: 400px;
+  left: 1150px;
+}
+
+#hexacal::after {
+  content: "FS";
+  /* Text overlap */
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ff003c;
+  /* War Red */
+  color: #000;
+  transform: translateX(-100%) skewX(-15deg);
+  transition: transform 0.4s cubic-bezier(0.7, 0, 0.2, 1);
+}
+
+#hexacal:hover {
+  box-shadow: -10px 0 0 #ff003c;
+  transform: translateX(5px);
+}
+
+#hexacal:hover::after {
+  transform: translateX(0) skewX(-15deg);
+}
+
+#hexacal:active {
+  transform: scale(0.9);
+}
+
+/* for the fs BUTTON  */
+#hexa {
+  all: unset;
+  /* Clean slate */
+  position: relative;
+  width: 160px;
+  height: 90px;
+  background: #1a1a1a;
+  color: #fff;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 1.3rem;
+  letter-spacing: 8px;
+  cursor: pointer;
+  clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+  /* Tactical slanted shape */
+  border-right: 4px solid #ff003c;
+  /* Red alert accent */
+  transition: 0.2s;
+  /* for the positioning  */
+  top: 400px;
+  left: 1150px;
+}
+
+#hexa::after {
+  content: "FS";
+  /* Text overlap */
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ff003c;
+  /* War Red */
+  color: #000;
+  transform: translateX(-100%) skewX(-15deg);
+  transition: transform 0.4s cubic-bezier(0.7, 0, 0.2, 1);
+}
+
+#hexa:hover {
+  box-shadow: -10px 0 0 #ff003c;
+  transform: translateX(5px);
+}
+
+#hexa:hover::after {
+  transform: translateX(0) skewX(-15deg);
+}
+
+#hexa:active {
+  transform: scale(0.9);
+}
+
+/* FOR THE NOTES BUTTON  */
+#pich {
+  all: unset;
+  /* Clean slate */
+  position: relative;
+  width: 160px;
+  height: 90px;
+  background: #1a1a1a;
+  color: #fff;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 1.3rem;
+  letter-spacing: 8px;
+  cursor: pointer;
+  clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+  /* Tactical slanted shape */
+  border-right: 4px solid #ff003c;
+  /* Red alert accent */
+  transition: 0.2s;
+  /* for the positioning  */
+  top: 305px;
+  left: 1000px;
+}
+
+#pich::after {
+  content: "NOTES";
+  /* Text overlap */
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ff003c;
+  /* War Red */
+  color: #000;
+  transform: translateX(-100%) skewX(-15deg);
+  transition: transform 0.4s cubic-bezier(0.7, 0, 0.2, 1);
+}
+
+#pich:hover {
+  box-shadow: -10px 0 0 #ff003c;
+  transform: translateX(5px);
+}
+
+#pich:hover::after {
+  transform: translateX(0) skewX(-15deg);
+}
+
+#pich:active {
+  transform: scale(0.9);
+}
+
+/* FOR THE NOTEPAD  */
+#notes-panel {
+  position: fixed;
+  right: -320px;
+  /* hidden position */
+  top: 0;
+  width: 300px;
+  height: 100vh;
+  background: #1c1f26;
+  color: #fff;
+  box-shadow: -5px 0 20px rgba(0, 0, 0, 0.4);
+  transition: right 0.35s ease;
+  z-index: 9999;
+  display: flex;
+  /* ALWAYS visible */
+  flex-direction: column;
+}
+
+
+#notes-panel.open {
+  right: 0;
+
+}
+
+.notes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  font-weight: 600;
+  background: #111;
+}
+
+#close-notes {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#notes-area {
+  flex: 1;
+  resize: none;
+  border: none;
+  outline: none;
+  padding: 12px;
+  font-size: 14px;
+  background: #1c1f26;
+  color: #fff;
+}
+
+/* FOR THE PREVIEW SCREEN  */
+#preview {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  transform: translateY(-50%);
+  z-index: 30;
+  font-size: 14px;
+  white-space: nowrap;
+  display: block !important;
+  visibility: visible !important;
+  pointer-events: none;
+  color: black;
+}

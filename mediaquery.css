@@ -1,0 +1,212 @@
+@media screen and (max-width: 600px) {
+  * {}
+
+  /* for the calculator  */
+  #para .sentence {
+    top: 20px;
+    left: 10px;
+    height: 20px;
+  }
+
+  /* for the calculator buttons */
+  #button1,
+  #button2,
+  #button3,
+  #button4,
+  #button5 {
+    height: 20px;
+    width: 330px;
+  }
+
+  /* for the purple circle to hide it  */
+  .circle1 {
+    position: absolute;
+    top: -2000px;
+  }
+
+  /* for the red circle - to hide it  */
+  .circle2 {
+    position: absolute;
+    top: 200px;
+  }
+
+  /* for the circle - to hide it  */
+  .circle6 {
+    position: absolute;
+    top: -2000px;
+    left: -10px;
+  }
+
+  .square1 {
+    position: absolute;
+    top: 20px;
+    left: -1000px;
+  }
+
+  .square2 {
+    position: absolute;
+    top: -2000px;
+  }
+
+  .home-img .img-box .img-item {
+    position: absolute;
+    left: -110px;
+    top: 150px;
+  }
+
+  /* for positioning the buttons */
+  #button1 {
+    position: absolute;
+    top: 330px;
+  }
+
+  #button2 {
+    position: absolute;
+    top: 400px;
+  }
+
+  #button3 {
+    position: absolute;
+    top: 470px;
+  }
+
+  #button4 {
+    position: absolute;
+    top: 535px;
+  }
+
+  #button5 {
+    top: 610px;
+    position: absolute;
+  }
+}
+
+/* for hiding the black line  */
+.input-container {
+  margin-bottom: 10px;
+  top: 75px;
+  left: -25px;
+}
+
+@media screen and (max-width: 600px) {
+
+  /* FOR THE FS BUTTON UDJUSTMENT  */
+  #hexa {
+    top: 20px;
+    position: absolute;
+    overflow: visible !important;
+    left: 5px;
+    height: 40px;
+    z-index: 100;
+    width: 100px;
+  }
+
+  /* FOR THE CAL BUTTON UDJUSTMENT  */
+  #hexacal {
+    top: 20px;
+    position: absolute;
+    overflow: visible !important;
+    left: 5px;
+    height: 40px;
+    z-index: 100;
+    width: 100px;
+  }
+
+  /* Notes container — FIXED */
+  #notes-panel {
+    position: absolute;
+    left: 30px;
+    top: 200px;
+    width: 260px;
+    height: 220px;
+    display: none;
+    /* default hidden */
+    z-index: 9999;
+    background: #1c1f26;
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  #notes-panel.open {
+    display: block;
+  }
+
+  /* FOR THE NOTES BUTTON  */
+  #pich {
+    position: absolute;
+    z-index: 99999;
+    left: 100px;
+    height: 50px;
+    width: 270px;
+    top: 10px;
+  }
+
+  /* Notes textarea */
+  #notes-area {
+    position: absolute;
+    left: 0px;
+    top: 60px;
+    width: 100px;
+  }
+
+  #button1,
+  #button2,
+  #button3,
+  #button4,
+  #button5,
+  #button6,
+  #button7 {
+    width: 335px;
+    height: 15px;
+  }
+
+  #button6 {
+    height: 5px;
+    position: absolute;
+    top: 195px;
+  }
+
+  #button7 {
+    position: absolute;
+    top: 260px;
+    height: 5px;
+  }
+
+  @media screen and (max-width: 600px) {
+
+    .input-container {
+      position: relative !important;
+      width: 332px !important;
+      height: 50px !important;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+    }
+
+    /* RESULT SCREEN (Blue Screen) */
+    #enter {
+      position: relative !important;
+      width: 345px !important;
+      height: 110px !important;
+      font-size: 30px !important;
+      padding-right: 70px !important;
+      z-index: 10;
+      display: block;
+    }
+
+    /* Preview Screen */
+    #preview {
+      position: absolute;
+      right: 15px;
+      top: 3px;
+      transform: translateY(-50%);
+      z-index: 30;
+      font-size: 14px;
+      white-space: nowrap;
+      display: block !important;
+      visibility: visible !important;
+      pointer-events: none;
+      color: black;
+    }
+  }
+}
